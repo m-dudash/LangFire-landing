@@ -1,0 +1,43 @@
+Task: Create a modern, high-conversion landing page for an Android app called "LangFire" using React, Tailwind CSS, and Framer Motion.
+
+Product Concept: > LangFire is an AI-powered language learning assistant that uses gamification to keep users engaged. The primary goal of the landing page is to host and distribute the APK file directly.
+
+Visual Identity & UI/UX:
+
+Color Palette: Vibrant orange gradients (from-orange-400 to-red-500), clean white backgrounds for readability, and deep "charcoal" (#121212) for high-contrast sections or footers.
+
+Style: Clean, "Apple-esque" aesthetic with large border-radii, glassmorphism effects, and smooth scroll animations.
+
+Responsiveness: Mobile-first design is critical.
+
+Required Sections:
+
+Navigation: Minimalist logo (LangFire) and a "Take Survey" link.
+
+Hero Section: >     * Catchy headline: "Master Languages Through Play."
+
+Sub-headline: "Meet LangFire—your AI language assistant fueled by gamified streaks and smart rewards."
+
+Primary CTA: A prominent "Download APK" button with a pulsing orange gradient effect.
+
+Visual: A placeholder for a phone mockup or an abstract 3D shape representing fire/growth.
+
+QR Context: A dedicated desktop-only side element or section featuring a QR Code for instant mobile downloading.
+
+Feature Grid: 3 cards highlighting: AI Conversations, Gamified Progress, and Offline Learning.
+
+Survey Block: A sleek, high-contrast (Charcoal background) section inviting users to "Shape the Future of LangFire" with a link to an external survey.
+
+Footer: Simple copyright, links, and social icons.
+
+Technical Specs:
+
+Use Lucide-react for iconography.
+
+The "Download" button should link to a placeholder path: /downloads/langfire.apk.
+
+Implement Framer Motion for "fade-in-up" animations as the user scrolls.
+
+Ensure the layout is a single-page architecture.
+
+Deliverable: Provide the complete App.js (or App.jsx) and any necessary Tailwind config extensions.
