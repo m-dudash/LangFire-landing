@@ -14,7 +14,7 @@ import {
 } from "lucide-react";
 
 const SURVEY_URL = "https://forms.gle/Wy4jrEGLz3GcPDZn7";
-const APK_URL = "https://github.com/m-dudash/LangFire/releases/download/LF/langfire.apk";
+const APK_URL = "https://github.com/m-dudash/LangFire/releases/download/LF/langfire_app.apk";
 const LOGO_SRC = "/langfire-logo.png";
 
 const fadeInUp = {
